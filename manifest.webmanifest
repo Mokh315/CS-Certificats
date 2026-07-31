@@ -1,0 +1,51 @@
+{
+  "name": "منصة إصدار الشهادات — كلية العلوم، جامعة القصيم",
+  "short_name": "الشهادات",
+  "description": "منصة وحدة العلاقات العامة بكلية العلوم لإصدار الشهادات بالعربية والإنجليزية، تعمل بدون إنترنت. | Bilingual certificate issuing platform, works offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0f1720",
+  "theme_color": "#123a2c",
+  "categories": [
+    "productivity",
+    "education",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "إصدار شهادة جديدة",
+      "short_name": "شهادة جديدة",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
